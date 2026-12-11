@@ -2,6 +2,33 @@
 // Set rank to null to show a project only in the full Projects section.
 export const projects = [
     {
+      id: "data-3301",
+      title: "The Economics of California College Towns",
+      type: "Introduction to Data Science · DATA 3301 · Final Research Project",
+      period: "August 2026 - December 2026",
+      coverLabel: "FALL 2026 - DATA 3301 RESEARCH PROJECT",
+      sfx: "ANALYZE!",
+      summary: "A team study of California college-town economics. My analysis tested whether student housing demand improved rent forecasts across ten university cities.",
+      tags: ["PYTHON", "SCIKIT-LEARN", "QUARTO", "PANDAS", "MATPLOTLIB", "LINEAR REGRESSION"],
+      links: [
+        { label: "GitHub", url: "https://github.com/control-group-data-3301/final-project" },
+        { label: "Project Website", url: "https://control-group-data-3301.github.io/final-project/" },
+        { label: "My Research Report", url: "https://control-group-data-3301.github.io/final-project/Omar/" }
+      ],
+      paragraphs: [
+        "Our DATA 3301 team studied how student housing demand, university affordability, restaurant composition, and college football performance relate to local rents or education costs. We published our analyses together on a Quarto website.",
+        "For my report, I combined Zillow rent estimates, IPEDS enrollment, university Common Data Sets, and Census housing counts to estimate off-campus or commuting students per renter-occupied unit. I tested this measure using 37 city-year observations across ten California university cities, with a chronological holdout for 2025 rent and leave-one-city-out cross-validation.",
+        "On the 2025 holdout, carrying each city's current rent forward produced the lowest mean absolute error at $60.43 in monthly rent. Adding the student demand measure to a current-rent regression did not beat that baseline in this sample."
+      ],
+      artwork: "project",
+      rank: null,
+      images: [
+        { src: "assets/images/projects/data-3301/project-overview.png", alt: "Team research website introducing the economics of California college towns." },
+        { src: "assets/images/projects/data-3301/student-housing-report.png", alt: "Opening section of Omar's report on student housing demand and next-year rent." },
+        { src: "assets/images/projects/data-3301/rent-forecast-results.png", alt: "Four scatterplots comparing predicted and actual 2025 rents for the baseline and three regression models." }
+      ]
+    },
+    {
     id: "tandem",
     title: "Tandem",
     type: "CalHacks 13.0 Submission",
