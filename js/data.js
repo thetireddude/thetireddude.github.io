@@ -9,7 +9,7 @@ export const projects = [
       coverLabel: "FALL 2026 - DATA 3301 RESEARCH PROJECT",
       sfx: "ANALYZE!",
       summary: "A team study of California college-town economics. My analysis tested whether student housing demand improved rent forecasts across ten university cities.",
-      tags: ["PYTHON", "SCIKIT-LEARN", "QUARTO", "PANDAS", "MATPLOTLIB", "LINEAR REGRESSION"],
+      tags: ["PYTHON", "SCIKIT-LEARN", "QUARTO", "PANDAS", "ALTAIR", "LINEAR REGRESSION"],
       links: [
         { label: "GitHub", url: "https://github.com/control-group-data-3301/final-project" },
         { label: "Project Website", url: "https://control-group-data-3301.github.io/final-project/" },
