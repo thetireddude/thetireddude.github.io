@@ -13,7 +13,8 @@ export const projects = [
       links: [
         { label: "GitHub", url: "https://github.com/control-group-data-3301/final-project" },
         { label: "Project Website", url: "https://control-group-data-3301.github.io/final-project/" },
-        { label: "My Research Report", url: "https://control-group-data-3301.github.io/final-project/Omar/" }
+        { label: "My Research Report", url: "https://control-group-data-3301.github.io/final-project/Omar/" },
+        { label: "My Colab Notebook", url: "https://colab.research.google.com /drive/1AOW2gGd3WwTRx3LL_4mhKgWYbgrXzwfk?usp =sharing"},
       ],
       paragraphs: [
         "Our DATA 3301 team studied how student housing demand, university affordability, restaurant composition, and college football performance relate to local rents or education costs. We published our analyses together on a Quarto website.",
